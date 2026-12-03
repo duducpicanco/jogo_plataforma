@@ -6,7 +6,9 @@
 typedef struct {
     float posicaoX;
     float posicaoY;
-    float velocidade;
+    float VelocidadeX;
+    float VelocidadeY;
+    bool NoChao;
 } Jogador;
 
 Jogador CriarJogador(float x, float y);
