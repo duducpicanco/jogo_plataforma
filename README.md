@@ -31,5 +31,5 @@ C
 - [x] Atualizar Readme
 - [x] Criar primeira cena 
 - [x] Movimentação do jogador
-- [ ] Primeira plataforma e interação
+- [x] Primeira plataforma e interação
 - [ ] Primeira fase
