@@ -1,0 +1,41 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar",
+            "type": "process",
+            "command": "gcc",
+            "args": [
+                "src/*.c",
+                "-o", "jogo.exe",
+                "-Iinclude",
+                "-g", "-Wall", "-Wextra",
+                "-lraylib", "-lopengl32", "-lgdi32", "-lwinmm"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "presentation": { "reveal": "silent", "clear": true },
+            "problemMatcher": {
+                "owner": "gcc",
+                "fileLocation": ["relative", "${workspaceFolder}"],
+                "pattern": {
+                    "regexp": "^(.*?):([0-9]+):([0-9]+): +(?:fatal +)?(warning|error): +(.*)$",
+                    "file": 1,
+                    "line": 2,
+                    "column": 3,
+                    "severity": 4,
+                    "message": 5
+                }
+            }
+        },
+        {
+            "label": "Jogar",
+            "type": "process",
+            "command": "${workspaceFolder}/jogo.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Compilar",
+            "presentation": { "reveal": "silent" },
+            "problemMatcher": [],
+            "group": { "kind": "build", "isDefault": true }
+        }
+    ]
+}
