@@ -29,6 +29,7 @@ C
 ## Tarefas iniciais do jogo:
 
 - [x] Atualizar Readme
-- [ ] Criar primeira cena 
-- [ ] Movimentação do jogador
+- [x] Criar primeira cena 
+- [x] Movimentação do jogador
+- [ ] Primeira plataforma e interação
 - [ ] Primeira fase
